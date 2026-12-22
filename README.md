@@ -98,18 +98,6 @@ CSE'28 Student • Google Student Ambassador • IEEEXplore Ambassador • SSoC 
 
 ---
 
-# 🏆 Leadership, Communities & Open Source
-
-| Role | Organization / Community |
-| :--- | :--- |
-| **Student Ambassador** | Google |
-| **Student Ambassador** | IEEEXplore |
-| **Program Committee Member** | IEEE Student Branch, SRMSCET |
-| **Coordinator** | Equinox Club, CSE Dept., SRMS CET |
-| **Open Source Contributor** | Social Summer of Code 2026 (SSOC) |
-
----
-
 # 📚 Areas of Interest
 
 * Backend Development
@@ -122,20 +110,6 @@ CSE'28 Student • Google Student Ambassador • IEEEXplore Ambassador • SSoC 
 * Cloud Computing
 
 ---
-
-# 📜 Certifications
-
-| Certificate | Organization |
-| :--- | :--- |
-| 🏅 Database Management System | NPTEL (IIT Kharagpur) |
-| 🏅 Data Analytics MasterClass | NoviTech R&D Pvt. Ltd. |
-| 🏅 Build with AI Agent Builder Camp | GeeksforGeeks |
-| 🏅 HTML & CSS Bootcamp | Let's Upgrade |
-| 🏅 AI Bootcamp | Intellipaat |
-
-
----
-
 
 ## 💡 Motto
 
